@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6fe36bbcde31f7f5ccd6f6cbd61210c9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6fe36bbcde31f7f5ccd6f6cbd61210c9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6fe36bbcde31f7f5ccd6f6cbd61210c9 = L.map(
+                "map_6fe36bbcde31f7f5ccd6f6cbd61210c9",
+                {
+                    center: [-36.8485, 174.7633],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_903236cde7fc5a6d05a1cacf37d6795b = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_903236cde7fc5a6d05a1cacf37d6795b.addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+            var marker_77287c196394c10a7c6011b81018eb57 = L.marker(
+                [-36.8913732, 174.7201737],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_d59ba10838888e6c0db0a77b696d4b98 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86eb9426017ce1d9946dd87d9ee06ea3 = $(`<div id="html_86eb9426017ce1d9946dd87d9ee06ea3" style="width: 100.0%; height: 100.0%;">Ahi. | sentiment: 0.91</div>`)[0];
+                popup_d59ba10838888e6c0db0a77b696d4b98.setContent(html_86eb9426017ce1d9946dd87d9ee06ea3);
+            
+        
+
+        marker_77287c196394c10a7c6011b81018eb57.bindPopup(popup_d59ba10838888e6c0db0a77b696d4b98)
+        ;
+
+        
+    
+    
+            var marker_2dfadb3bc4d4f5db6fe9445d35e9ec7d = L.marker(
+                [-36.844336, 174.770383],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_b1d76092fa0e01d61921b5232048e8a2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5102d6efe7e4aea8f40e29b15f6aae71 = $(`<div id="html_5102d6efe7e4aea8f40e29b15f6aae71" style="width: 100.0%; height: 100.0%;">Amano | sentiment: 0.87</div>`)[0];
+                popup_b1d76092fa0e01d61921b5232048e8a2.setContent(html_5102d6efe7e4aea8f40e29b15f6aae71);
+            
+        
+
+        marker_2dfadb3bc4d4f5db6fe9445d35e9ec7d.bindPopup(popup_b1d76092fa0e01d61921b5232048e8a2)
+        ;
+
+        
+    
+    
+            var marker_a6e3f984f2a16ada1697d49f9ae8cfc7 = L.marker(
+                [-36.8577924, 174.7579848],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_fc8f8dbc76fc2525ca3941c04f9f24d6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb3025d49e01309b42942cfb91c604f5 = $(`<div id="html_eb3025d49e01309b42942cfb91c604f5" style="width: 100.0%; height: 100.0%;">Atelier | sentiment: 0.27</div>`)[0];
+                popup_fc8f8dbc76fc2525ca3941c04f9f24d6.setContent(html_eb3025d49e01309b42942cfb91c604f5);
+            
+        
+
+        marker_a6e3f984f2a16ada1697d49f9ae8cfc7.bindPopup(popup_fc8f8dbc76fc2525ca3941c04f9f24d6)
+        ;
+
+        
+    
+    
+            var marker_4df55ab36dbabb63d750dde2154c7353 = L.marker(
+                [-36.8410877, 174.7570025],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_dc7467b98dd8395b4e84da58ab2b83b2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_195d6ae1fcd78b0597cfcc1907f272cc = $(`<div id="html_195d6ae1fcd78b0597cfcc1907f272cc" style="width: 100.0%; height: 100.0%;">Baduzzi | sentiment: 0.32</div>`)[0];
+                popup_dc7467b98dd8395b4e84da58ab2b83b2.setContent(html_195d6ae1fcd78b0597cfcc1907f272cc);
+            
+        
+
+        marker_4df55ab36dbabb63d750dde2154c7353.bindPopup(popup_dc7467b98dd8395b4e84da58ab2b83b2)
+        ;
+
+        
+    
+    
+            var marker_3295ee66db957f2f0021f395f3c08e74 = L.marker(
+                [-36.8493368, 174.7622728],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_66461888f1af7fe6fd2b902786cad817 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_205d8fd6a75b5943267cad66381d5cfc = $(`<div id="html_205d8fd6a75b5943267cad66381d5cfc" style="width: 100.0%; height: 100.0%;">Cassia | sentiment: 0.23</div>`)[0];
+                popup_66461888f1af7fe6fd2b902786cad817.setContent(html_205d8fd6a75b5943267cad66381d5cfc);
+            
+        
+
+        marker_3295ee66db957f2f0021f395f3c08e74.bindPopup(popup_66461888f1af7fe6fd2b902786cad817)
+        ;
+
+        
+    
+    
+            var marker_f2e019238ef40e7dd040e6d1844ab9d0 = L.marker(
+                [-36.8495544, 174.7642892],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_54510192ef53fd321aaa74f45d0591b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8c159f88521c2c6ccea415d19b7e0436 = $(`<div id="html_8c159f88521c2c6ccea415d19b7e0436" style="width: 100.0%; height: 100.0%;">Celine Mediterranean Cuisine | sentiment: 0.14</div>`)[0];
+                popup_54510192ef53fd321aaa74f45d0591b7.setContent(html_8c159f88521c2c6ccea415d19b7e0436);
+            
+        
+
+        marker_f2e019238ef40e7dd040e6d1844ab9d0.bindPopup(popup_54510192ef53fd321aaa74f45d0591b7)
+        ;
+
+        
+    
+    
+            var marker_c4e200327265b583210274e86aca4c4e = L.marker(
+                [-36.8524018, 174.7826925],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_c885536b73c78baa6f280151a828660e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dd7fc6413f14d82422bf2a6b77ba83cd = $(`<div id="html_dd7fc6413f14d82422bf2a6b77ba83cd" style="width: 100.0%; height: 100.0%;">Cibo | sentiment: 0.24</div>`)[0];
+                popup_c885536b73c78baa6f280151a828660e.setContent(html_dd7fc6413f14d82422bf2a6b77ba83cd);
+            
+        
+
+        marker_c4e200327265b583210274e86aca4c4e.bindPopup(popup_c885536b73c78baa6f280151a828660e)
+        ;
+
+        
+    
+    
+            var marker_f6a31270e7baaed4d32c761329763624 = L.marker(
+                [-36.8473012, 174.7650663],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_6ecc44b9ec7b9e62b38581978a6f0867 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_68b573d11465bf1494cf4262992d4547 = $(`<div id="html_68b573d11465bf1494cf4262992d4547" style="width: 100.0%; height: 100.0%;">Culprit. | sentiment: 0.86</div>`)[0];
+                popup_6ecc44b9ec7b9e62b38581978a6f0867.setContent(html_68b573d11465bf1494cf4262992d4547);
+            
+        
+
+        marker_f6a31270e7baaed4d32c761329763624.bindPopup(popup_6ecc44b9ec7b9e62b38581978a6f0867)
+        ;
+
+        
+    
+    
+            var marker_d6a48a0b8f1427e2642c642b715c8a7d = L.marker(
+                [-36.8490506, 174.7624171],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_f7fc75b9f7b8cdbe2b250fd0aada0818 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33fa802f279dc6dd55ba12473596df89 = $(`<div id="html_33fa802f279dc6dd55ba12473596df89" style="width: 100.0%; height: 100.0%;">Depot | sentiment: 0.05</div>`)[0];
+                popup_f7fc75b9f7b8cdbe2b250fd0aada0818.setContent(html_33fa802f279dc6dd55ba12473596df89);
+            
+        
+
+        marker_d6a48a0b8f1427e2642c642b715c8a7d.bindPopup(popup_f7fc75b9f7b8cdbe2b250fd0aada0818)
+        ;
+
+        
+    
+    
+            var marker_cb7073a7046d6217d1e9c63869bf3e8e = L.marker(
+                [-36.851717, 174.7446551],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_29e2e6637614969ff1f0f41528be3888 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f8d0e3d3cc128c90ebe2e231a65e4ea0 = $(`<div id="html_f8d0e3d3cc128c90ebe2e231a65e4ea0" style="width: 100.0%; height: 100.0%;">Farina | sentiment: 0.17</div>`)[0];
+                popup_29e2e6637614969ff1f0f41528be3888.setContent(html_f8d0e3d3cc128c90ebe2e231a65e4ea0);
+            
+        
+
+        marker_cb7073a7046d6217d1e9c63869bf3e8e.bindPopup(popup_29e2e6637614969ff1f0f41528be3888)
+        ;
+
+        
+    
+    
+            var marker_61bccac0c0ed9e14b65878a320455705 = L.marker(
+                [-36.8764534, 174.7507298],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_b0d7e4768d41158a97eb10022b560b9c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a971b745690b0a1d9858695a5346cbf = $(`<div id="html_4a971b745690b0a1d9858695a5346cbf" style="width: 100.0%; height: 100.0%;">Forest | sentiment: 0.22</div>`)[0];
+                popup_b0d7e4768d41158a97eb10022b560b9c.setContent(html_4a971b745690b0a1d9858695a5346cbf);
+            
+        
+
+        marker_61bccac0c0ed9e14b65878a320455705.bindPopup(popup_b0d7e4768d41158a97eb10022b560b9c)
+        ;
+
+        
+    
+    
+            var marker_e0baa245a46d22b9571a81df27bc42a2 = L.marker(
+                [-36.85728, 174.7601507],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_b96e90eda8d7025341de73f54bc0c004 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67e0f26209dbaa7bd83edf8b5662a871 = $(`<div id="html_67e0f26209dbaa7bd83edf8b5662a871" style="width: 100.0%; height: 100.0%;">Gemmayze Street | sentiment: 0.23</div>`)[0];
+                popup_b96e90eda8d7025341de73f54bc0c004.setContent(html_67e0f26209dbaa7bd83edf8b5662a871);
+            
+        
+
+        marker_e0baa245a46d22b9571a81df27bc42a2.bindPopup(popup_b96e90eda8d7025341de73f54bc0c004)
+        ;
+
+        
+    
+    
+            var marker_9e237787c75920ed5b978de223040664 = L.marker(
+                [-36.8561708, 174.780749],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_186c6a30ecefc64eb127e15a25730743 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5b7e9ebbaa80e491d323c5d23be6077 = $(`<div id="html_b5b7e9ebbaa80e491d323c5d23be6077" style="width: 100.0%; height: 100.0%;">Gerome | sentiment: 0.19</div>`)[0];
+                popup_186c6a30ecefc64eb127e15a25730743.setContent(html_b5b7e9ebbaa80e491d323c5d23be6077);
+            
+        
+
+        marker_9e237787c75920ed5b978de223040664.bindPopup(popup_186c6a30ecefc64eb127e15a25730743)
+        ;
+
+        
+    
+    
+            var marker_4f7aabe0c92fcb68eb48e95ca2b2a606 = L.marker(
+                [-36.8448503, 174.7685082],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_861553581ab1f9f64de6cb5762928b3e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a6a6903ed83cf8dcd3c6c9717f9f580e = $(`<div id="html_a6a6903ed83cf8dcd3c6c9717f9f580e" style="width: 100.0%; height: 100.0%;">Ghost Street (Restaurant) | sentiment: 0.21</div>`)[0];
+                popup_861553581ab1f9f64de6cb5762928b3e.setContent(html_a6a6903ed83cf8dcd3c6c9717f9f580e);
+            
+        
+
+        marker_4f7aabe0c92fcb68eb48e95ca2b2a606.bindPopup(popup_861553581ab1f9f64de6cb5762928b3e)
+        ;
+
+        
+    
+    
+            var marker_781e135dc1a9437f7cb69b3b7e2a96f0 = L.marker(
+                [-36.8432292, 174.7624765],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_414de89ac14841f55aec08e8bcd23305 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eeea4a51356cfbcad6dc89a87d6f5db6 = $(`<div id="html_eeea4a51356cfbcad6dc89a87d6f5db6" style="width: 100.0%; height: 100.0%;">Hello Beasty | sentiment: 0.23</div>`)[0];
+                popup_414de89ac14841f55aec08e8bcd23305.setContent(html_eeea4a51356cfbcad6dc89a87d6f5db6);
+            
+        
+
+        marker_781e135dc1a9437f7cb69b3b7e2a96f0.bindPopup(popup_414de89ac14841f55aec08e8bcd23305)
+        ;
+
+        
+    
+    
+            var marker_97dd3e28c9d294ee6e0e9f088818cee9 = L.marker(
+                [-36.8471465, 174.768651],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_a2601e0b35284067c5d518b6d752202b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03d340a778d1eba3c8125ae9bbca5ccf = $(`<div id="html_03d340a778d1eba3c8125ae9bbca5ccf" style="width: 100.0%; height: 100.0%;">Hugo's Bistro | sentiment: 0.32</div>`)[0];
+                popup_a2601e0b35284067c5d518b6d752202b.setContent(html_03d340a778d1eba3c8125ae9bbca5ccf);
+            
+        
+
+        marker_97dd3e28c9d294ee6e0e9f088818cee9.bindPopup(popup_a2601e0b35284067c5d518b6d752202b)
+        ;
+
+        
+    
+    
+            var marker_c200a416c03bead36d9dc8c9bee0aacc = L.marker(
+                [-36.863188, 174.7609587],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_5f8892ce7a5fb3963f53866d43e156bb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee04677cf7d1347d7e03b0170461816f = $(`<div id="html_ee04677cf7d1347d7e03b0170461816f" style="width: 100.0%; height: 100.0%;">KAZUYA restaurant | sentiment: 0.30</div>`)[0];
+                popup_5f8892ce7a5fb3963f53866d43e156bb.setContent(html_ee04677cf7d1347d7e03b0170461816f);
+            
+        
+
+        marker_c200a416c03bead36d9dc8c9bee0aacc.bindPopup(popup_5f8892ce7a5fb3963f53866d43e156bb)
+        ;
+
+        
+    
+    
+            var marker_730234b1229c55360212cacfcf2f5b89 = L.marker(
+                [-36.855751, 174.7626589],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_8c0a4d7ccd411e7260b4c8bab0649381 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ee8497728cd6921337c911083736d40 = $(`<div id="html_9ee8497728cd6921337c911083736d40" style="width: 100.0%; height: 100.0%;">Le Garde-Manger | sentiment: 0.27</div>`)[0];
+                popup_8c0a4d7ccd411e7260b4c8bab0649381.setContent(html_9ee8497728cd6921337c911083736d40);
+            
+        
+
+        marker_730234b1229c55360212cacfcf2f5b89.bindPopup(popup_8c0a4d7ccd411e7260b4c8bab0649381)
+        ;
+
+        
+    
+    
+            var marker_1dcec27c4409ec1b722a429c59a522ca = L.marker(
+                [-36.8491524, 174.7623443],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_3aa5ac0c580151e41704a2df521b0c82 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dbd904c8075906edcf35d1965295c02f = $(`<div id="html_dbd904c8075906edcf35d1965295c02f" style="width: 100.0%; height: 100.0%;">MASU by Nic Watt | sentiment: 0.29</div>`)[0];
+                popup_3aa5ac0c580151e41704a2df521b0c82.setContent(html_dbd904c8075906edcf35d1965295c02f);
+            
+        
+
+        marker_1dcec27c4409ec1b722a429c59a522ca.bindPopup(popup_3aa5ac0c580151e41704a2df521b0c82)
+        ;
+
+        
+    
+    
+            var marker_d118d1df7a1d78c5380ed5f118b251f7 = L.marker(
+                [-36.8484624, 174.7659183],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_e5b1df24254162ee7baebcaa9e853327 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8278c6cd98daadfa3f87bde56822f350 = $(`<div id="html_8278c6cd98daadfa3f87bde56822f350" style="width: 100.0%; height: 100.0%;">Mezze Bar | sentiment: 0.25</div>`)[0];
+                popup_e5b1df24254162ee7baebcaa9e853327.setContent(html_8278c6cd98daadfa3f87bde56822f350);
+            
+        
+
+        marker_d118d1df7a1d78c5380ed5f118b251f7.bindPopup(popup_e5b1df24254162ee7baebcaa9e853327)
+        ;
+
+        
+    
+    
+            var marker_376454dc9869442dd1740126ac08077f = L.marker(
+                [-36.8485379, 174.7546714],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_caf1c8193d3f698d87cd52f4d031b3e6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b703a8ae9a2eb1dc210c065371e85f7 = $(`<div id="html_3b703a8ae9a2eb1dc210c065371e85f7" style="width: 100.0%; height: 100.0%;">Milenta | sentiment: 0.36</div>`)[0];
+                popup_caf1c8193d3f698d87cd52f4d031b3e6.setContent(html_3b703a8ae9a2eb1dc210c065371e85f7);
+            
+        
+
+        marker_376454dc9869442dd1740126ac08077f.bindPopup(popup_caf1c8193d3f698d87cd52f4d031b3e6)
+        ;
+
+        
+    
+    
+            var marker_ae736f444a65e65561eb3ef2d74bbada = L.marker(
+                [-36.8176727, 174.7325379],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_8278466d4899c56f34ac74aea7d07966 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c35909be38a7b27d2e10ba805e5f45f = $(`<div id="html_5c35909be38a7b27d2e10ba805e5f45f" style="width: 100.0%; height: 100.0%;">Moxie Restaurant | sentiment: 0.17</div>`)[0];
+                popup_8278466d4899c56f34ac74aea7d07966.setContent(html_5c35909be38a7b27d2e10ba805e5f45f);
+            
+        
+
+        marker_ae736f444a65e65561eb3ef2d74bbada.bindPopup(popup_8278466d4899c56f34ac74aea7d07966)
+        ;
+
+        
+    
+    
+            var marker_6d16aed8a584acde04fbb3b9361e1819 = L.marker(
+                [-36.8447494, 174.7682977],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_12a34432b2541162b99d956ddcacbd5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b64fc36255d26ce6244443e75fe6b5a0 = $(`<div id="html_b64fc36255d26ce6244443e75fe6b5a0" style="width: 100.0%; height: 100.0%;">Mr. Morris | sentiment: 0.21</div>`)[0];
+                popup_12a34432b2541162b99d956ddcacbd5b.setContent(html_b64fc36255d26ce6244443e75fe6b5a0);
+            
+        
+
+        marker_6d16aed8a584acde04fbb3b9361e1819.bindPopup(popup_12a34432b2541162b99d956ddcacbd5b)
+        ;
+
+        
+    
+    
+            var marker_4761ae64a37eebb4ba8a4be6d5dd3145 = L.marker(
+                [-36.8998757, 174.772799],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_886d08e6f85d8e6dc51b81800a7eb752 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af37698e371bc656062c0a52f463927b = $(`<div id="html_af37698e371bc656062c0a52f463927b" style="width: 100.0%; height: 100.0%;">One Tree Grill | sentiment: 0.92</div>`)[0];
+                popup_886d08e6f85d8e6dc51b81800a7eb752.setContent(html_af37698e371bc656062c0a52f463927b);
+            
+        
+
+        marker_4761ae64a37eebb4ba8a4be6d5dd3145.bindPopup(popup_886d08e6f85d8e6dc51b81800a7eb752)
+        ;
+
+        
+    
+    
+            var marker_304591702631af5fbdf0385a73b8bab4 = L.marker(
+                [-36.8416148, 174.758848],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_44e08100435c0bd849332b6e52661fc9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25c3aba54c89d2316d7908b8f1da36b3 = $(`<div id="html_25c3aba54c89d2316d7908b8f1da36b3" style="width: 100.0%; height: 100.0%;">Onemata | sentiment: 0.25</div>`)[0];
+                popup_44e08100435c0bd849332b6e52661fc9.setContent(html_25c3aba54c89d2316d7908b8f1da36b3);
+            
+        
+
+        marker_304591702631af5fbdf0385a73b8bab4.bindPopup(popup_44e08100435c0bd849332b6e52661fc9)
+        ;
+
+        
+    
+    
+            var marker_47d418a94a97bb22675985f103c5090e = L.marker(
+                [-36.8476796, 174.7699221],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_420b01535856489b0ed3d5ac95bfa6da = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d66074bedbd050dd38a91380dcda5821 = $(`<div id="html_d66074bedbd050dd38a91380dcda5821" style="width: 100.0%; height: 100.0%;">Onslow | sentiment: 0.94</div>`)[0];
+                popup_420b01535856489b0ed3d5ac95bfa6da.setContent(html_d66074bedbd050dd38a91380dcda5821);
+            
+        
+
+        marker_47d418a94a97bb22675985f103c5090e.bindPopup(popup_420b01535856489b0ed3d5ac95bfa6da)
+        ;
+
+        
+    
+    
+            var marker_c9851699b41abe7344bcbedfe3086a28 = L.marker(
+                [-36.8442787, 174.7687983],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_6540ece4f0c551525a4c16b7cba6a37d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ca974a82dd3e5fd1529f992a8be1c6c = $(`<div id="html_9ca974a82dd3e5fd1529f992a8be1c6c" style="width: 100.0%; height: 100.0%;">Ortolana | sentiment: 0.29</div>`)[0];
+                popup_6540ece4f0c551525a4c16b7cba6a37d.setContent(html_9ca974a82dd3e5fd1529f992a8be1c6c);
+            
+        
+
+        marker_c9851699b41abe7344bcbedfe3086a28.bindPopup(popup_6540ece4f0c551525a4c16b7cba6a37d)
+        ;
+
+        
+    
+    
+            var marker_b6bfb33236f5c1413b35d7a3911efd9d = L.marker(
+                [-36.8579246, 174.7564933],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_a168bf1c66034eff5602d3779c4b8cb1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b263c029ee912f60b64c92fc450996f = $(`<div id="html_1b263c029ee912f60b64c92fc450996f" style="width: 100.0%; height: 100.0%;">Otto Restaurant | sentiment: 0.38</div>`)[0];
+                popup_a168bf1c66034eff5602d3779c4b8cb1.setContent(html_1b263c029ee912f60b64c92fc450996f);
+            
+        
+
+        marker_b6bfb33236f5c1413b35d7a3911efd9d.bindPopup(popup_a168bf1c66034eff5602d3779c4b8cb1)
+        ;
+
+        
+    
+    
+            var marker_2484a81d21c9ea6f9185df2506c56df7 = L.marker(
+                [-36.8564651, 174.7459382],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_194cbb368c4402058b42b59690d3932f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f171257815acc79b50258cef66ec5c09 = $(`<div id="html_f171257815acc79b50258cef66ec5c09" style="width: 100.0%; height: 100.0%;">Ponsonby Central | sentiment: 0.33</div>`)[0];
+                popup_194cbb368c4402058b42b59690d3932f.setContent(html_f171257815acc79b50258cef66ec5c09);
+            
+        
+
+        marker_2484a81d21c9ea6f9185df2506c56df7.bindPopup(popup_194cbb368c4402058b42b59690d3932f)
+        ;
+
+        
+    
+    
+            var marker_e6c5cf7732308a62dab195c82c8d058d = L.marker(
+                [-36.8526813, 174.7448518],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_b45d3d663173a32bf626e1c8931276e7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a15144de2d666d8b32d3ed71da9ab420 = $(`<div id="html_a15144de2d666d8b32d3ed71da9ab420" style="width: 100.0%; height: 100.0%;">Prego Restaurant | sentiment: 0.45</div>`)[0];
+                popup_b45d3d663173a32bf626e1c8931276e7.setContent(html_a15144de2d666d8b32d3ed71da9ab420);
+            
+        
+
+        marker_e6c5cf7732308a62dab195c82c8d058d.bindPopup(popup_b45d3d663173a32bf626e1c8931276e7)
+        ;
+
+        
+    
+    
+            var marker_aa007006e22a9fef55c48314baf331ed = L.marker(
+                [-36.8390261, 174.7432756],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_9c5403b9f1adbc0f25bb521a968039fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a839790b33a06173db0fb0990444b9b2 = $(`<div id="html_a839790b33a06173db0fb0990444b9b2" style="width: 100.0%; height: 100.0%;">Sails Restaurant | sentiment: 0.33</div>`)[0];
+                popup_9c5403b9f1adbc0f25bb521a968039fe.setContent(html_a839790b33a06173db0fb0990444b9b2);
+            
+        
+
+        marker_aa007006e22a9fef55c48314baf331ed.bindPopup(popup_9c5403b9f1adbc0f25bb521a968039fe)
+        ;
+
+        
+    
+    
+            var marker_c3b639984371db9dfb6d6309f180a24e = L.marker(
+                [-36.8432124, 174.7633032],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_961f3603fbb7c55b96a867ec82221f11 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee9fe37946da83cf00769cbd977973b5 = $(`<div id="html_ee9fe37946da83cf00769cbd977973b5" style="width: 100.0%; height: 100.0%;">Soul Bar & Bistro | sentiment: 0.32</div>`)[0];
+                popup_961f3603fbb7c55b96a867ec82221f11.setContent(html_ee9fe37946da83cf00769cbd977973b5);
+            
+        
+
+        marker_c3b639984371db9dfb6d6309f180a24e.bindPopup(popup_961f3603fbb7c55b96a867ec82221f11)
+        ;
+
+        
+    
+    
+            var marker_c5289e6995a30452b7e4388870699ea0 = L.marker(
+                [-36.8556856, 174.7802193],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_52e50b4889d26827bd6de57adebd3e1d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_90bab54d85e13319f6ae34bff2fd77d9 = $(`<div id="html_90bab54d85e13319f6ae34bff2fd77d9" style="width: 100.0%; height: 100.0%;">Tala | sentiment: 0.00</div>`)[0];
+                popup_52e50b4889d26827bd6de57adebd3e1d.setContent(html_90bab54d85e13319f6ae34bff2fd77d9);
+            
+        
+
+        marker_c5289e6995a30452b7e4388870699ea0.bindPopup(popup_52e50b4889d26827bd6de57adebd3e1d)
+        ;
+
+        
+    
+    
+            var marker_eaedee7044feb9c1e351a78349b55ecc = L.marker(
+                [-36.8529881, 174.7588172],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_8bcf33e9527b25a929c32c613efc3772 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_512655b6cba8cc097d9723c8c32380eb = $(`<div id="html_512655b6cba8cc097d9723c8c32380eb" style="width: 100.0%; height: 100.0%;">Thai E-Sarn | sentiment: 0.30</div>`)[0];
+                popup_8bcf33e9527b25a929c32c613efc3772.setContent(html_512655b6cba8cc097d9723c8c32380eb);
+            
+        
+
+        marker_eaedee7044feb9c1e351a78349b55ecc.bindPopup(popup_8bcf33e9527b25a929c32c613efc3772)
+        ;
+
+        
+    
+    
+            var marker_ef5059a0fe240899a8ae5c479b8f672d = L.marker(
+                [-36.8503505, 174.7631383],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_2981b1b182cb16adebecd7810f6f27fd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_afb0979f979582e76d9323c5e801ac9c = $(`<div id="html_afb0979f979582e76d9323c5e801ac9c" style="width: 100.0%; height: 100.0%;">Tony's Original Steak & Seafood Restaurant | sentiment: 0.35</div>`)[0];
+                popup_2981b1b182cb16adebecd7810f6f27fd.setContent(html_afb0979f979582e76d9323c5e801ac9c);
+            
+        
+
+        marker_ef5059a0fe240899a8ae5c479b8f672d.bindPopup(popup_2981b1b182cb16adebecd7810f6f27fd)
+        ;
+
+        
+    
+    
+            var marker_7ae2daa5fb4cebc8dc8f4078ded621e8 = L.marker(
+                [-36.8440965, 174.7691422],
+                {
+}
+            ).addTo(map_6fe36bbcde31f7f5ccd6f6cbd61210c9);
+        
+    
+        var popup_1d2010fc52f6d7e096a2f6913cfa8b65 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3327a48915303b96be4431e1615bfd4b = $(`<div id="html_3327a48915303b96be4431e1615bfd4b" style="width: 100.0%; height: 100.0%;">alma | sentiment: 0.91</div>`)[0];
+                popup_1d2010fc52f6d7e096a2f6913cfa8b65.setContent(html_3327a48915303b96be4431e1615bfd4b);
+            
+        
+
+        marker_7ae2daa5fb4cebc8dc8f4078ded621e8.bindPopup(popup_1d2010fc52f6d7e096a2f6913cfa8b65)
+        ;
+
+        
+    
+</script>
+</html>
